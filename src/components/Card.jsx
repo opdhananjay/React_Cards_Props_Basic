@@ -14,7 +14,7 @@ function Card(prop) {
                 <h3>{prop.company} <span>{prop.posted}</span> </h3>
                 <h2>Senior UI/UX Designer</h2>
                 <div className='tags'>
-                    <h4>{prop.jobType}</h4>
+                    <h4>{prop.jobtype}</h4>
                     <h4>{prop.level}</h4>
                 </div>
             </div>
